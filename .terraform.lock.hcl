@@ -2,23 +2,26 @@
 # Manual edits may be lost in future updates.
 
 provider "registry.terraform.io/cloudflare/cloudflare" {
-  version     = "2.25.0"
-  constraints = "2.25.0"
+  version     = "5.30.0"
+  constraints = "5.30.0"
   hashes = [
-    "h1:bHqH6i2d6cvKcVPh4LE53JQsIHiFH95Ucr7u3l7oBeA=",
-    "zh:0c2e4665615fa732cd7a025599afa788cf980d1e3e89b20127f8dd5198a3e124",
-    "zh:1d09a74f6ee533ae9db4064a9a6ec466ca7e7f53ed2033f95ce66ff066becc9e",
-    "zh:21f9c1b5d30dc691909b4d1f4635171dc53009109cd7b15ac3ee9c23d84dcc10",
-    "zh:332cbf7da45231fda97d4ca9d840d70558055b45fb63247f57717572c09edde4",
-    "zh:4056c8fd7b6ca9f2b96a583ee11e3ee5e11ec0706a4f5fa1816f2bacda359a31",
-    "zh:5a6e134331acc5c9833993f98cbe48e05c995b8d09ac5d4a11fe4c1488fa34ed",
-    "zh:71c30ce22b906f9130b7d1afe6ca5be281f7dda1b46c6565b9acd22ca3e30fcb",
-    "zh:83e53ed8489a8c65d8e39e43ba5c8298b19eba0dfa30c0d2f99d69e81e6516af",
-    "zh:89900baa4735eb9c678815689979765653ff639a528ac0bbe3fceee50028bea8",
-    "zh:8ba0ea263f0e04589ec95de2381913e6a3b71d7b67c2e2ddbdd78a023ce5949f",
-    "zh:a98c952cda50a7286e8286697b195d1dc8c016090023b4b8cd6f772734b7fd71",
-    "zh:c670798e60fd4807524bf7d407ad284c5674b32f42e56005f63cd356233a2310",
-    "zh:dadd6787f390379f7f231e1176d24ff7841ac9c6b1e742c6bf506309492f89e1",
+    "h1:NxMn7OFjTtzHfywm9ApG7ihXGUWTvHyYUlE7TfSDHbs=",
+    "h1:QoLyxQOiprZ4GNtzcQ8uIQBH7KqGZh/qBuHZ4ZmJcPg=",
+    "h1:cVBUKcrlxL5lwXtXVfLN9rLOBMm5ZJ5ubOXheZNwVjo=",
+    "h1:giF6IwqLkz9ZE7KrAUqjwLl5yzSMT8M5VjJ+L0nnmmg=",
+    "h1:hOZIL0FKBrIJQLFxjTcCTcD3+9EX6LAfF5z7SvRSi7g=",
+    "h1:pUC18Fh745X59mbmDmgfpYKnXit+eUHcNBs/er1L8qg=",
+    "h1:u2Uf9tlcO9iHvy3rzkRspkWpXm+mwWpWVTbcMPT/DH4=",
+    "h1:vSJ8bXDo/TK1f7h+KN9rJ3E8drnKezOM0OQdgu17mkc=",
+    "zh:12d72091aaa841671b1a9a5ef243ff444d8a4676e9bdaaca72e968db46030483",
+    "zh:84755faf99bb35c55081f570d80abd737aa6ebdadc9ee98d509c7bf61b405a78",
+    "zh:873edc434aca74b7ff6e8fa4176f11b0c7524c7aa33b3cc663d62de59c48bf75",
+    "zh:8af607c0cde90416ef83a7fd4c03e4c651e6ce72abbd88af63b0047328808a70",
+    "zh:b746bc5455cff876a5609ddfa79cb55c79fa2532fa7c3b073b7df1146716946e",
+    "zh:e6396e475cb58c23f1069328251c73435cc61af3d592201024eb66bc54831e88",
+    "zh:eb54bc62f198588d0b03c671395e03fdc6500b706b9b9f25b5a535e9c6c65941",
+    "zh:f809ab383cca0a5f83072981c64208cbd7fa67e986a86ee02dd2c82333221e32",
+    "zh:fbefd69e28768521d01ced3924f81fb86cfe8179375ab068bf5104ffc304d435",
   ]
 }
 
